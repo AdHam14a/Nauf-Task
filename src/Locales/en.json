@@ -1,0 +1,197 @@
+{
+  "navbar": {
+    "home": "Home",
+    "features": "Features",
+    "about": "About",
+    "platforms": "Platforms",
+    "testimonials": "Testimonials"
+  },
+  "crossSite": {
+    "badge": "Smart Cross-Selling",
+    "title": "Turn Every Conversation into Extra Sales!",
+    "description": "Nouf listens to customers, understands their needs, and suggests additional products automatically."
+  },
+  "faq": {
+    "title": "FAQ's",
+    "items": [
+      {
+        "question": "Does the solution support multiple languages and dialects... ?",
+        "answer": "Yes. Our system supports various Arabic dialects and English to ensure global reach."
+      },
+      {
+        "question": "Is the voice assistant easy to integrate into our existing platform ?",
+        "answer": "Yes. Our system provides a lightweight API and SDKs that can be integrated into websites, mobile apps, and e-commerce platforms with minimal development effort."
+      },
+      {
+        "question": "Is voice data stored or processed securely ...?",
+        "answer": "We prioritize security. All voice data is encrypted and processed in compliance with global privacy standards."
+      }
+    ]
+  },
+  "contact": {
+    "title_part1": "Let's Connect and Bring",
+    "title_highlight": "AI Voice",
+    "title_part2": "to Your Business",
+    "description": "Explore seamless integration opportunities and discover how our enterprise-grade AI voice agents can transform your customer interactions. Let's build the future together.",
+    "labels": {
+      "name": "Full Name",
+      "company": "Company",
+      "email": "Work Email",
+      "phone": "Phone Number",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": "John Smith",
+      "company": "Acme Corporation",
+      "email": "john@company.com",
+      "phone": "+1 (555) 123-4567",
+      "message": "Tell us about your integration needs..."
+    },
+    "button": "Request Integration Demo",
+    "subtext": "We'll get back to you within 24 hours."
+  },
+  "footer": {
+    "sections": {
+      "about": {
+        "title": "About Nouf",
+        "overview": "Company Overview",
+        "careers": "Careers",
+        "press": "Press & Media",
+        "testimonials": "Testimonials"
+      },
+      "resources": {
+        "title": "Resources",
+        "blog": "Blog",
+        "help": "Help Center",
+        "webinars": "Webinars & Events",
+        "cases": "Case Studies"
+      },
+      "support": {
+        "title": "Support & Contact",
+        "contact": "Contact Us",
+        "tech": "Technical Support",
+        "feedback": "Feedback",
+        "forum": "Community Forum"
+      },
+      "connect": {
+        "title": "Connect",
+        "twitter": "Twitter / X"
+      }
+    },
+    "copyright": "©2025 Nouf • All rights reserved.",
+    "legal": {
+      "terms": "Terms of use",
+      "privacy": "Privacy policy",
+      "security": "Security"
+    }
+  },
+  "benefits": {
+    "items": [
+      {
+        "icon": "trend",
+        "highlight": "Higher",
+        "title": "Conversion Rates",
+        "description": "When customers find products faster through voice, they complete purchases more often — boosting your overall sales."
+      },
+      {
+        "icon": "thunder",
+        "highlight": "Faster",
+        "title": "Product Discovery",
+        "description": "Nouf helps users reach the right product in seconds, reducing drop-offs caused by long searches or complicated filters."
+      },
+      {
+        "icon": "smile",
+        "highlight": "Better",
+        "title": "User Experience",
+        "description": "Voice search makes shopping smoother, more intuitive, more accessible — especially for users who struggle with typing."
+      },
+      {
+        "icon": "cable",
+        "highlight": "Plug-Play",
+        "title": "Integration",
+        "description": "Add Nouf to your store with a simple script. No technical setup, no development time — just plug it in and start using it."
+      },
+      {
+        "icon": "arrows",
+        "highlight": "Smart",
+        "title": "Insights",
+        "description": "Gain valuable data about what users are asking for, popular voice queries, and customer intent — helping you improve products."
+      }
+    ]
+  },
+  "pricing": {
+    "badge": "Pricing",
+    "title_part1": "Free Integration. Pay",
+    "title_part2": "Only Per Call.",
+    "description": "We integrate the full voice-agent system for free — no setup fees or contracts.",
+    "price_tag": "1 SAR per call",
+    "price_subtext": "Up to 5 minutes per call",
+    "features": {
+      "automation": "AI Voice Automation",
+      "setup": "Zero Setup Fees",
+      "scaling": "Scales With Your Traffic"
+    },
+    "button": "Contact Us"
+  },
+  "infoFooter": {
+    "text": "160,000+ customers in over 120 countries grow their businesses with Nouf"
+  },
+  "hero": {
+    "badge": "Voice-First, Business-Ready",
+    "title_part1": "Deliver instant AI-powered voice",
+    "title_part2": "experiences to your customers",
+    "description_part1": "Nouf is an AI Voice Agent that lets your users order, ask, or interact with your service using",
+    "description_part2": "natural conversation — fully integrated with your platform in minutes.",
+    "button": "Get Started"
+  },
+  "howItWorks": {
+    "mainTitle": "How it Works..?",
+    "step1": { "title": "Press the Mic", "desc": "Simply tap the microphone button to start your voice search instantly" },
+    "step2": { "title": "Say What You're Looking For", "desc": "Speak naturally — whether it's a product name, category, or description." },
+    "step3": { "title": "Nouf Understands", "desc": "Nouf instantly understands your request." },
+    "step4": { "title": "Get Smart Suggestions", "desc": "See the best matching products." },
+    "step5": { "title": "Refine with Simple Questions", "desc": "Answer a few quick questions if you want to specify color, size, or price" },
+    "step6": { "title": "Choose & Buy", "desc": "Select the best product and add it to your cart effortlessly." }
+  },
+  "features": {
+    "mainTitle": "Features & Tech",
+    "list": [
+      {
+        "icon": "merge",
+        "title": "Plug-and-Play API",
+        "highlight": "Integrate Nouf",
+        "desc": "in minutes, no complex setup. Works seamlessly with web and mobile apps instantly."
+      },
+      {
+        "icon": "user",
+        "title": "Accurate Speech Recognition",
+        "highlight": "Understands",
+        "desc": "Arabic & English clearly for every customer"
+      },
+      {
+        "icon": "brain",
+        "title": "Intent-Based AI",
+        "highlight": "Recognizes",
+        "desc": "what users mean, not just the words they say"
+      },
+      {
+        "icon": "lock",
+        "title": "Enterprise-Grade Security",
+        "highlight": "Protects",
+        "desc": "user data with full encryption and compliance"
+      },
+      {
+        "icon": "language",
+        "title": "Easy Customization",
+        "highlight": "Integrate Nouf",
+        "desc": "in minutes, no complex setup."
+      },
+      {
+        "icon": "report",
+        "title": "Scalable & Reliable",
+        "highlight": "Track",
+        "desc": "interactions, engagement, and conversions easily"
+      }
+    ]
+  }
+}
